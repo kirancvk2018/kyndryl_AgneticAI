@@ -1,0 +1,35 @@
+Prompt: I prefer concise summaries with the most critical work orders shown first.
+
+prompt: My main objective is improving SLA compliance and reducing delayed work orders.
+
+prompt: WO1005 is the most important work order for my team because it impacts a key customer.
+
+*After storing the above memories, ask: (it uses memory and tool call to generate response)
+prompt: What should I focus on today?
+
+prompt: Give me an operational status update.
+
+prompt: I prefer dashboard-style summaries.
+
+Exit the application, then Restart the application.
+prompt: How should work orders be presented to me?
+
+Semantic Memory Search
+prompt (which gets stored): I like urgent maintenance issues shown before routine work.
+
+*After storing the above memories, ask:
+
+prompt: What items deserve immediate attention?
+
+What Should NOT Be Remembered
+Prompt: Tell me about WO1001.
+
+Expected behavior:
+
+Assistant may call lookup_work_order().
+*No memory should be saved because this is a one-time query answered using tool, not a preference or business context.
+
+Duplicate Detection
+*Say the following twice:
+
+I prefer concise summaries.

@@ -1,0 +1,12 @@
+# Pinned versions tested with Python 3.10.11 on Windows 11.
+# Official MCP Python SDK (2026-07-28 stateless protocol support)
+mcp==2.3.0
+# Configuration and validation
+python-dotenv==1.2.4
+pydantic==2.13.5
+# HTTP server for the MCP endpoint and HTTP client for the raw-HTTP demo
+uvicorn==0.53.0
+httpx==0.28.1
+# Optional OpenAI tool calling for the AI Assistant (used only when OPENAI_API_KEY is set)
+openai==3.63.0
+

@@ -1,0 +1,59 @@
+{
+  "dataset_notice": "SIMULATED TRAINING DATA. These records are fictional and exist only for classroom demonstrations. They do not represent any real organization.",
+  "reporting_period": "Simulated month (training scenario)",
+  "work_orders": [
+    {
+      "id": "WO1001",
+      "description": "Server maintenance",
+      "status": "In Progress",
+      "priority": "High",
+      "assigned_team": "Infrastructure",
+      "resolution_target_hours": 24
+    },
+    {
+      "id": "WO1002",
+      "description": "Network upgrade",
+      "status": "Completed",
+      "priority": "Medium",
+      "assigned_team": "Network Operations",
+      "resolution_target_hours": 48
+    },
+    {
+      "id": "WO1003",
+      "description": "Database backup",
+      "status": "Pending",
+      "priority": "High",
+      "assigned_team": "Database Team",
+      "resolution_target_hours": 12
+    },
+    {
+      "id": "WO1004",
+      "description": "Application patching",
+      "status": "Delayed",
+      "priority": "Critical",
+      "assigned_team": "Application Support",
+      "resolution_target_hours": 8
+    },
+    {
+      "id": "WO1005",
+      "description": "Security audit",
+      "status": "In Progress",
+      "priority": "Medium",
+      "assigned_team": "Security Operations",
+      "resolution_target_hours": 48
+    }
+  ],
+  "operational_kpis": {
+    "total_work_orders": 150,
+    "completed_work_orders": 110,
+    "pending_work_orders": 25,
+    "delayed_work_orders": 15,
+    "sla_compliance_percent": 92.5,
+    "average_resolution_time_hours": 18.5
+  },
+  "kpi_notes": [
+    "Consistency check: completed (110) + pending (25) + delayed (15) = 150 = total work orders.",
+    "Because the three status counts already add up to the total, 'pending_work_orders' is defined as all open orders that are not yet completed or delayed. This group includes orders that are In Progress (such as WO1001 and WO1005).",
+    "The work order list above is a sample of 5 records, not the full population of 150."
+  ]
+}

@@ -1,0 +1,29 @@
+Press 1
+Prompt: tell me one business operations scenario in less than 20 words
+continue chat: can you repeat this?
+
+Chat: back and Press 1. It continues with same response id
+
+prompt: what we were discussing about?
+
+chat: back and Press 2
+
+prompt: what we were discussing about?
+
+prompt: which website I should use to resolve the issue
+
+chat: back and press 1
+
+prompt: tell me about the first option you suggested
+
+chat: back and press 4 : Conversation resets
+
+chat: press 1
+prompt: what we were discussing about?
+
+chat: back and press 3
+
+prompt: What are the five important KPIs for warehouse operations?
+Here, both APis get same prompt and generate response. Unlike completions API, responses API has response id which maintains conversation using response id
+ 
+

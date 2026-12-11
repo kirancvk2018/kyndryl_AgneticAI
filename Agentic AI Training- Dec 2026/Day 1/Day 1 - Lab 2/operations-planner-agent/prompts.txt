@@ -1,0 +1,22 @@
+chat: presee 1:
+prompt: Show me all pending work orders.
+out of the three, select first one and tell me team name
+* it uses history and provide response. no tool call.
+
+hit enter and return to main chat page.
+
+Press 1 and then 4.
+
+prompt: Analyze all work orders with pending status and determine inventory risks.
+* agent should be able to link work order WO1002 and P102
+
+prompt: Determine the most likely reasons for declining On-Time Delivery performance using available shipment, vendor, and operational data.
+
+out of context prompt: What are the best tourist attractions in Paris?
+*single task in plan
+
+
+
+
+
+

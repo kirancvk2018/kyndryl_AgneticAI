@@ -1,0 +1,7 @@
+# MCP Python SDK. Version 1.x is pinned on purpose: it provides
+# mcp.server.fastmcp.FastMCP, which this lab uses. MCP 2.x renamed FastMCP to MCPServer.
+mcp>=1.10,<2
+# OpenAI Python SDK (used for the Responses API).
+openai>=3.0,<4
+# Loads your settings from the .env file.
+python-dotenv>=1.0,<2

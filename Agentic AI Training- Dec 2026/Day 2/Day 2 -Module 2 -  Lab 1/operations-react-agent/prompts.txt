@@ -1,0 +1,26 @@
+Press 1
+Prompt: What is the status of work order WO1002?
+
+prompt: Is P103 in stock?
+
+Prompt: What is the current operational efficiency?
+
+
+chat prompts
+Which work orders are assigned to R202?
+what is the resource type
+
+---
+New conversation : 2 or more tool calls
+---
+Prompt: Check whether WO1004 is blocked due to inventory shortages.
+
+Prompt: Analyze capacity risks for work order WO1006.
+
+---
+New conversation
+---
+
+Prompt: Investigate operational issues that may affect on-time delivery. Identify inventory, resource, vendor and work-order related contributors.
+
+

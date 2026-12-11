@@ -1,0 +1,57 @@
+{
+  "dataset_name": "Simulated Operations Dataset (classroom use only)",
+  "as_of_date": "2026-12-03",
+  "work_orders": [
+    {
+      "work_order_id": "WO1001",
+      "description": "Server maintenance",
+      "status": "In Progress",
+      "priority": "High",
+      "assigned_team": "Infrastructure Team",
+      "due_date": "2026-12-05"
+    },
+    {
+      "work_order_id": "WO1002",
+      "description": "Network upgrade",
+      "status": "Completed",
+      "priority": "Medium",
+      "assigned_team": "Network Team",
+      "due_date": "2026-11-25"
+    },
+    {
+      "work_order_id": "WO1003",
+      "description": "Database backup",
+      "status": "Pending",
+      "priority": "High",
+      "assigned_team": "Database Team",
+      "due_date": "2026-12-08"
+    },
+    {
+      "work_order_id": "WO1004",
+      "description": "Application patching",
+      "status": "Delayed",
+      "priority": "Critical",
+      "assigned_team": "Application Support Team",
+      "due_date": "2026-11-30"
+    },
+    {
+      "work_order_id": "WO1005",
+      "description": "Security audit",
+      "status": "In Progress",
+      "priority": "Medium",
+      "assigned_team": "Security Team",
+      "due_date": "2026-12-15"
+    }
+  ],
+  "kpis": {
+    "total_work_orders": 5,
+    "completed_work_orders": 1,
+    "pending_work_orders": 1,
+    "delayed_work_orders": 1,
+    "in_progress_work_orders": 2,
+    "average_resolution_time_hours": 38.5,
+    "sla_met_work_orders": 3,
+    "sla_evaluated_work_orders": 5,
+    "sla_compliance_percentage": 60.0
+  }
+}

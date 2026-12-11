@@ -1,0 +1,17 @@
+# Jaeger (all-in-one) for the Observable Multi-Agent Operations lab.
+# Start:  docker compose up -d
+# Stop:   docker compose down
+# UI:     http://localhost:16686
+# OTLP:   the notebook sends traces to http://localhost:4318/v1/traces
+
+services:
+  jaeger:
+    image: jaegertracing/jaeger:2.11.0
+    container_name: jaeger-ops-lab
+    command:
+      - "--set"
+      - "receivers.otlp.protocols.http.endpoint=0.0.0.0:4318"
+    ports:
+      - "16686:16686"   # Jaeger web UI
+      - "4318:4318"     # OTLP over HTTP (receives traces from the notebook)
+    restart: unless-stopped

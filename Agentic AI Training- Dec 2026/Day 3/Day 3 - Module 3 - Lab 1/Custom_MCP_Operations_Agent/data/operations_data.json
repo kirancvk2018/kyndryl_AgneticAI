@@ -1,0 +1,8 @@
+{
+  "total_work_orders": 150,
+  "completed_work_orders": 110,
+  "pending_work_orders": 25,
+  "delayed_work_orders": 15,
+  "average_resolution_time_hours": 18.5,
+  "sla_compliance_percentage": 92.5
+}

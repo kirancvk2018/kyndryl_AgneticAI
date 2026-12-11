@@ -1,0 +1,5 @@
+# Minimum versions match the packages this lab was tested with.
+# Existing installs that meet these minimums are reused as they are.
+openai>=2.54.0
+python-dotenv>=1.2.4
+langchain>=1.3.14

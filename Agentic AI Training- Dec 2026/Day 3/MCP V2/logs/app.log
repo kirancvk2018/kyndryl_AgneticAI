@@ -1,0 +1,53 @@
+2026-12-08 10:25:01,909 | INFO    | mcp_server | MCP server starting on http://127.0.0.1:8000/mcp (stateless Streamable HTTP)
+2026-12-08 10:26:59,406 | INFO    | mcp_server | MCP server starting on http://127.0.0.1:8000/mcp (stateless Streamable HTTP)
+2026-12-08 10:34:00,051 | INFO    | mcp_server | Request received | tool=get_department_report | args={'department': 'Finance'}
+2026-12-08 10:34:00,135 | INFO    | mcp_server | Response sent | tool=get_department_report | status=success  | 84.0 ms
+2026-12-08 10:34:15,837 | INFO    | mcp_server | Request received | tool=get_employee_details | args={'employee_id': 'EMP1001'}
+2026-12-08 10:34:15,839 | INFO    | mcp_server | Response sent | tool=get_employee_details | status=success  | 2.1 ms
+2026-12-08 10:34:24,543 | INFO    | mcp_server | Request received | tool=get_ticket_status | args={'ticket_id': 'TKT1001'}
+2026-12-08 10:34:24,546 | INFO    | mcp_server | Response sent | tool=get_ticket_status | status=success  | 2.5 ms
+2026-12-08 10:43:59,658 | INFO    | mcp_server | MCP server starting on http://127.0.0.1:8000/mcp (stateless Streamable HTTP)
+2026-12-08 11:13:36,544 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 11:13:38,944 | ERROR   | mcp_client | OpenAI tool selection failed | BadRequestError; using keyword rules
+2026-12-08 11:13:38,960 | INFO    | mcp_server | Request received | tool=get_employee_details | args={'employee_id': 'EMP1001'}
+2026-12-08 11:13:38,965 | INFO    | mcp_server | Response sent | tool=get_employee_details | status=success  | 4.6 ms
+2026-12-08 11:13:39,088 | INFO    | mcp_client | Tool call finished | tool=get_employee_details | success | 140.1 ms
+2026-12-08 11:14:07,392 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 11:14:26,944 | ERROR   | mcp_client | OpenAI tool selection failed | BadRequestError; using keyword rules
+2026-12-08 11:14:26,957 | INFO    | mcp_server | Request received | tool=get_employee_details | args={'employee_id': 'EMP1001'}
+2026-12-08 11:14:26,959 | INFO    | mcp_server | Response sent | tool=get_employee_details | status=success  | 1.9 ms
+2026-12-08 11:14:27,012 | INFO    | mcp_client | Tool call finished | tool=get_employee_details | success | 62.9 ms
+2026-12-08 11:14:57,561 | ERROR   | mcp_client | OpenAI tool selection failed | BadRequestError; using keyword rules
+2026-12-08 11:15:49,177 | ERROR   | mcp_client | OpenAI tool selection failed | BadRequestError; using keyword rules
+2026-12-08 11:15:49,186 | INFO    | mcp_server | Request received | tool=get_employee_details | args={'employee_id': 'EMP1006'}
+2026-12-08 11:15:49,187 | INFO    | mcp_server | Response sent | tool=get_employee_details | status=success  | 1.1 ms
+2026-12-08 11:15:49,198 | INFO    | mcp_client | Tool call finished | tool=get_employee_details | success | 16.1 ms
+2026-12-08 11:16:24,946 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 11:17:06,709 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 11:17:18,261 | ERROR   | mcp_client | OpenAI tool selection failed | BadRequestError; using keyword rules
+2026-12-08 11:18:14,477 | ERROR   | mcp_client | OpenAI tool selection failed | BadRequestError; using keyword rules
+2026-12-08 11:18:14,487 | INFO    | mcp_server | Request received | tool=search_internal_knowledge | args={'query': 'how I can reset password'}
+2026-12-08 11:18:14,490 | INFO    | mcp_server | Response sent | tool=search_internal_knowledge | status=success  | 3.2 ms
+2026-12-08 11:18:14,569 | INFO    | mcp_client | Tool call finished | tool=search_internal_knowledge | success | 88.1 ms
+2026-12-08 17:19:59,860 | INFO    | mcp_server | MCP server starting on http://127.0.0.1:8000/mcp (stateless Streamable HTTP)
+2026-12-08 17:22:09,088 | INFO    | mcp_server | Request received | tool=create_purchase_request | args={'employee_id': 'EMP1001', 'item_name': 'Laptop', 'quantity': 1, 'business_justification': 'lab setup', 'estimated_cost': 30.0}
+2026-12-08 17:22:09,090 | INFO    | mcp_server | Response sent | tool=create_purchase_request | status=error INVALID_INPUT | 2.2 ms
+2026-12-08 17:22:29,940 | INFO    | mcp_server | Request received | tool=create_purchase_request | args={'employee_id': 'EMP1001', 'item_name': 'Laptop', 'quantity': 1, 'business_justification': 'lab setup for image processing', 'estimated_cost': 30.0}
+2026-12-08 17:22:29,951 | INFO    | mcp_server | Response sent | tool=create_purchase_request | status=success  | 10.5 ms
+2026-12-08 17:24:20,687 | INFO    | mcp_server | Request received | tool=create_support_ticket | args={'employee_id': 'EMP1002', 'category': 'Hardware', 'description': 'Printer on 4th floor is not working', 'priority': 'Medium'}
+2026-12-08 17:24:20,697 | INFO    | mcp_server | Response sent | tool=create_support_ticket | status=success  | 10.1 ms
+2026-12-08 17:24:48,893 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 17:25:41,772 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 17:26:29,036 | ERROR   | mcp_client | OpenAI tool selection failed | BadRequestError: Error code: 400 - Unsupported value: 'temperature' does not support 0 with this model. Only the default (1) value is supported.; using keyword rules
+2026-12-08 17:26:29,045 | INFO    | mcp_server | Request received | tool=create_support_ticket | args={'employee_id': 'EMP1001', 'category': 'Other', 'description': 'I want to create a support ticket. EMP1001', 'priority': 'Medium'}
+2026-12-08 17:26:29,050 | INFO    | mcp_server | Response sent | tool=create_support_ticket | status=success  | 4.5 ms
+2026-12-08 17:26:29,127 | INFO    | mcp_client | Tool call finished | tool=create_support_ticket | success | 88.0 ms
+2026-12-08 17:27:43,774 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 17:28:33,253 | INFO    | mcp_server | Request received | tool=create_support_ticket | args={'employee_id': 'EMP1001', 'category': 'Software', 'description': 'It is a software item', 'priority': 'Medium'}
+2026-12-08 17:28:33,256 | INFO    | mcp_server | Response sent | tool=create_support_ticket | status=success  | 3.0 ms
+2026-12-08 17:28:33,299 | INFO    | mcp_client | Tool call finished | tool=create_support_ticket | success | 48.6 ms
+2026-12-08 17:30:18,862 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 17:30:29,071 | INFO    | mcp_client | Tool discovery OK | protocol=2026-07-28 | tools=6
+2026-12-08 17:31:38,152 | INFO    | mcp_server | Request received | tool=create_purchase_request | args={'employee_id': 'EMP1001', 'item_name': 'screen', 'quantity': 5, 'business_justification': 'Useful for handling multi tasking with applications.', 'estimated_cost': 200.0}
+2026-12-08 17:31:38,157 | INFO    | mcp_server | Response sent | tool=create_purchase_request | status=success  | 4.9 ms
+2026-12-08 17:31:38,201 | INFO    | mcp_client | Tool call finished | tool=create_purchase_request | success | 55.4 ms

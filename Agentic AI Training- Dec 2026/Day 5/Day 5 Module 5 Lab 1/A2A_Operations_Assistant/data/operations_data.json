@@ -1,0 +1,82 @@
+{
+  "disclaimer": "SIMULATED TRAINING DATA. All values in this file are invented for classroom use and do not describe any real organization.",
+  "kpis": {
+    "total_work_orders": 150,
+    "completed_work_orders": 110,
+    "pending_work_orders": 25,
+    "delayed_work_orders": 15,
+    "sla_compliance_percent": 92.5,
+    "average_resolution_time_hours": 18.5,
+    "operational_availability_percent": 98.7,
+    "notes": "The KPI totals cover all 150 work orders. The work_orders list below holds 5 sample records only."
+  },
+  "work_orders": [
+    {
+      "id": "WO1001",
+      "description": "Server maintenance",
+      "status": "In Progress",
+      "priority": "High",
+      "assigned_team": "Infrastructure"
+    },
+    {
+      "id": "WO1002",
+      "description": "Network upgrade",
+      "status": "Completed",
+      "priority": "Medium",
+      "assigned_team": "Network Operations"
+    },
+    {
+      "id": "WO1003",
+      "description": "Database backup",
+      "status": "Pending",
+      "priority": "High",
+      "assigned_team": "Database Team"
+    },
+    {
+      "id": "WO1004",
+      "description": "Application patching",
+      "status": "Delayed",
+      "priority": "Critical",
+      "assigned_team": "Application Support"
+    },
+    {
+      "id": "WO1005",
+      "description": "Security audit",
+      "status": "In Progress",
+      "priority": "Medium",
+      "assigned_team": "Security Operations"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "INV001",
+      "item": "Network routers",
+      "available_quantity": 8,
+      "minimum_required": 10
+    },
+    {
+      "id": "INV002",
+      "item": "Backup storage units",
+      "available_quantity": 15,
+      "minimum_required": 5
+    },
+    {
+      "id": "INV003",
+      "item": "Server memory modules",
+      "available_quantity": 4,
+      "minimum_required": 8
+    },
+    {
+      "id": "INV004",
+      "item": "Firewall appliances",
+      "available_quantity": 6,
+      "minimum_required": 4
+    },
+    {
+      "id": "INV005",
+      "item": "SSD drives",
+      "available_quantity": 20,
+      "minimum_required": 10
+    }
+  ]
+}

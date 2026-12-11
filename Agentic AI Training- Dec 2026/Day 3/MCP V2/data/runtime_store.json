@@ -1,0 +1,458 @@
+{
+  "company": "GlobalTech Services (fictional)",
+  "as_of_date": "2026-12-04",
+  "departments": [
+    {
+      "name": "Finance",
+      "head": "Marcus Lee",
+      "description": "Budgeting, payroll processing, accounts payable and receivable, financial reporting."
+    },
+    {
+      "name": "Operations",
+      "head": "Olivia Grant",
+      "description": "Logistics, service delivery, facilities and day-to-day operational performance."
+    },
+    {
+      "name": "IT",
+      "head": "Daniel Okoro",
+      "description": "Laptops, business applications, networks, accounts and the IT Service Desk."
+    },
+    {
+      "name": "Human Resources",
+      "head": "James Walker",
+      "description": "Recruitment, employee records, onboarding, learning and wellbeing."
+    }
+  ],
+  "employees": [
+    {
+      "employee_id": "EMP1001",
+      "name": "Aisha Rahman",
+      "department": "Finance",
+      "designation": "Senior Accountant",
+      "location": "London",
+      "manager_id": "EMP1002"
+    },
+    {
+      "employee_id": "EMP1002",
+      "name": "Marcus Lee",
+      "department": "Finance",
+      "designation": "Finance Manager",
+      "location": "London",
+      "manager_id": "EMP1010"
+    },
+    {
+      "employee_id": "EMP1003",
+      "name": "Priya Nair",
+      "department": "Operations",
+      "designation": "Logistics Coordinator",
+      "location": "Manchester",
+      "manager_id": "EMP1010"
+    },
+    {
+      "employee_id": "EMP1004",
+      "name": "Tom Becker",
+      "department": "Operations",
+      "designation": "Operations Supervisor",
+      "location": "Manchester",
+      "manager_id": "EMP1010"
+    },
+    {
+      "employee_id": "EMP1005",
+      "name": "Sofia Mendes",
+      "department": "IT",
+      "designation": "Systems Administrator",
+      "location": "London",
+      "manager_id": "EMP1006"
+    },
+    {
+      "employee_id": "EMP1006",
+      "name": "Daniel Okoro",
+      "department": "IT",
+      "designation": "IT Manager",
+      "location": "London",
+      "manager_id": "EMP1010"
+    },
+    {
+      "employee_id": "EMP1007",
+      "name": "Hannah Clarke",
+      "department": "Human Resources",
+      "designation": "HR Specialist",
+      "location": "Birmingham",
+      "manager_id": "EMP1008"
+    },
+    {
+      "employee_id": "EMP1008",
+      "name": "James Walker",
+      "department": "Human Resources",
+      "designation": "HR Manager",
+      "location": "Birmingham",
+      "manager_id": "EMP1010"
+    },
+    {
+      "employee_id": "EMP1009",
+      "name": "Liam Turner",
+      "department": "IT",
+      "designation": "Helpdesk Analyst",
+      "location": "Remote",
+      "manager_id": "EMP1006"
+    },
+    {
+      "employee_id": "EMP1010",
+      "name": "Olivia Grant",
+      "department": "Operations",
+      "designation": "Operations Director",
+      "location": "London",
+      "manager_id": null
+    }
+  ],
+  "support_tickets": [
+    {
+      "ticket_id": "TKT1001",
+      "employee_id": "EMP1001",
+      "category": "Software",
+      "description": "Excel crashes when opening the month-end consolidation workbook.",
+      "priority": "High",
+      "status": "In Progress",
+      "assigned_team": "Application Support",
+      "created_date": "2026-11-20",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "ticket_id": "TKT1002",
+      "employee_id": "EMP1003",
+      "category": "Hardware",
+      "description": "Barcode scanner at the Manchester depot is not connecting to the laptop.",
+      "priority": "Medium",
+      "status": "Open",
+      "assigned_team": "Hardware Support",
+      "created_date": "2026-11-25",
+      "last_updated": "2026-11-25"
+    },
+    {
+      "ticket_id": "TKT1003",
+      "employee_id": "EMP1004",
+      "category": "Network",
+      "description": "Wi-Fi drops every hour on the second floor of the Manchester office.",
+      "priority": "High",
+      "status": "In Progress",
+      "assigned_team": "Network Team",
+      "created_date": "2026-11-18",
+      "last_updated": "2026-12-02"
+    },
+    {
+      "ticket_id": "TKT1004",
+      "employee_id": "EMP1007",
+      "category": "Access/Account",
+      "description": "Cannot access the new recruitment portal after role change.",
+      "priority": "Medium",
+      "status": "Waiting for User",
+      "assigned_team": "IT Service Desk",
+      "created_date": "2026-11-28",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "ticket_id": "TKT1005",
+      "employee_id": "EMP1008",
+      "category": "Email",
+      "description": "Shared HR mailbox is not receiving external applications.",
+      "priority": "Critical",
+      "status": "Open",
+      "assigned_team": "Network Team",
+      "created_date": "2026-12-02",
+      "last_updated": "2026-12-02"
+    },
+    {
+      "ticket_id": "TKT1006",
+      "employee_id": "EMP1002",
+      "category": "Software",
+      "description": "Request to install the latest budgeting add-in on the finance laptop.",
+      "priority": "Low",
+      "status": "Resolved",
+      "assigned_team": "Application Support",
+      "created_date": "2026-11-10",
+      "last_updated": "2026-11-14"
+    },
+    {
+      "ticket_id": "TKT1007",
+      "employee_id": "EMP1005",
+      "category": "Access/Account",
+      "description": "Password reset required for the service account used by the backup job.",
+      "priority": "High",
+      "status": "Resolved",
+      "assigned_team": "IT Service Desk",
+      "created_date": "2026-11-05",
+      "last_updated": "2026-11-05"
+    },
+    {
+      "ticket_id": "TKT1008",
+      "employee_id": "EMP1009",
+      "category": "Hardware",
+      "description": "Docking station for remote laptop does not charge the device.",
+      "priority": "Low",
+      "status": "Open",
+      "assigned_team": "Hardware Support",
+      "created_date": "2026-12-01",
+      "last_updated": "2026-12-01"
+    },
+    {
+      "ticket_id": "TKT1009",
+      "employee_id": "EMP1006",
+      "category": "Network",
+      "description": "VPN gateway timeout for staff working from home.",
+      "priority": "Critical",
+      "status": "Closed",
+      "assigned_team": "Network Team",
+      "created_date": "2026-10-30",
+      "last_updated": "2026-11-02"
+    },
+    {
+      "ticket_id": "TKT1010",
+      "employee_id": "EMP1001",
+      "category": "Email",
+      "description": "Calendar invitations from the finance team are not syncing to the phone.",
+      "priority": "Low",
+      "status": "In Progress",
+      "assigned_team": "IT Service Desk",
+      "created_date": "2026-12-03",
+      "last_updated": "2026-12-03"
+    },
+    {
+      "ticket_id": "TKT1011",
+      "employee_id": "EMP1002",
+      "category": "Hardware",
+      "description": "Printer on 4th floor is not working",
+      "priority": "Medium",
+      "status": "Open",
+      "assigned_team": "Hardware Support",
+      "created_date": "2026-12-08",
+      "last_updated": "2026-12-08"
+    },
+    {
+      "ticket_id": "TKT1012",
+      "employee_id": "EMP1001",
+      "category": "Other",
+      "description": "I want to create a support ticket. EMP1001",
+      "priority": "Medium",
+      "status": "Open",
+      "assigned_team": "IT Service Desk",
+      "created_date": "2026-12-08",
+      "last_updated": "2026-12-08"
+    },
+    {
+      "ticket_id": "TKT1013",
+      "employee_id": "EMP1001",
+      "category": "Software",
+      "description": "It is a software item",
+      "priority": "Medium",
+      "status": "Open",
+      "assigned_team": "Application Support",
+      "created_date": "2026-12-08",
+      "last_updated": "2026-12-08"
+    }
+  ],
+  "purchase_requests": [
+    {
+      "request_id": "PR2001",
+      "employee_id": "EMP1001",
+      "item_name": "Ergonomic office chair",
+      "quantity": 1,
+      "business_justification": "Replacement for a damaged chair to support long finance working hours.",
+      "estimated_cost": 420.0,
+      "approval_status": "Approved",
+      "submitted_date": "2026-11-12"
+    },
+    {
+      "request_id": "PR2002",
+      "employee_id": "EMP1002",
+      "item_name": "Financial planning software licence",
+      "quantity": 5,
+      "business_justification": "Five additional seats needed for the new forecasting team.",
+      "estimated_cost": 4800.0,
+      "approval_status": "Pending Approval",
+      "submitted_date": "2026-11-27"
+    },
+    {
+      "request_id": "PR2003",
+      "employee_id": "EMP1003",
+      "item_name": "Barcode scanners",
+      "quantity": 4,
+      "business_justification": "Replace aging scanners at the Manchester depot to reduce dispatch errors.",
+      "estimated_cost": 1960.0,
+      "approval_status": "Pending Approval",
+      "submitted_date": "2026-11-30"
+    },
+    {
+      "request_id": "PR2004",
+      "employee_id": "EMP1007",
+      "item_name": "Interview room display screen",
+      "quantity": 1,
+      "business_justification": "Video interview screen for the Birmingham recruitment room.",
+      "estimated_cost": 650.0,
+      "approval_status": "Pending Approval",
+      "submitted_date": "2026-12-01"
+    },
+    {
+      "request_id": "PR2005",
+      "employee_id": "EMP1009",
+      "item_name": "Noise-cancelling headsets",
+      "quantity": 3,
+      "business_justification": "Helpdesk analysts need clear audio on busy support calls.",
+      "estimated_cost": 285.0,
+      "approval_status": "Approved",
+      "submitted_date": "2026-11-22"
+    },
+    {
+      "request_id": "PR2006",
+      "employee_id": "EMP1001",
+      "item_name": "Laptop",
+      "quantity": 1,
+      "business_justification": "lab setup for image processing",
+      "estimated_cost": 30.0,
+      "approval_status": "Approved",
+      "submitted_date": "2026-12-08"
+    },
+    {
+      "request_id": "PR2007",
+      "employee_id": "EMP1001",
+      "item_name": "screen",
+      "quantity": 5,
+      "business_justification": "Useful for handling multi tasking with applications.",
+      "estimated_cost": 200.0,
+      "approval_status": "Approved",
+      "submitted_date": "2026-12-08"
+    }
+  ],
+  "knowledge_articles": [
+    {
+      "article_id": "KB001",
+      "title": "How to reset your network password",
+      "keywords": [
+        "password",
+        "reset",
+        "login",
+        "account",
+        "locked"
+      ],
+      "description": "Steps to reset a corporate password through the self-service portal and unlock a locked account.",
+      "recommended_action": "Use the self-service password portal. If still locked after 15 minutes, raise an Access/Account ticket."
+    },
+    {
+      "article_id": "KB002",
+      "title": "Connecting to the VPN from home",
+      "keywords": [
+        "vpn",
+        "remote",
+        "home",
+        "work from home",
+        "connect"
+      ],
+      "description": "Install the corporate VPN client and sign in with your company account.",
+      "recommended_action": "Restart the VPN client and reconnect. If the gateway times out, raise a Network ticket."
+    },
+    {
+      "article_id": "KB003",
+      "title": "Printer setup on the Manchester depot network",
+      "keywords": [
+        "printer",
+        "print",
+        "depot",
+        "manchester"
+      ],
+      "description": "Add the depot printers using the standard print server path.",
+      "recommended_action": "Map the printer from the Print Server menu. Contact Hardware Support if it remains offline."
+    },
+    {
+      "article_id": "KB004",
+      "title": "Excel crashes and add-in troubleshooting",
+      "keywords": [
+        "excel",
+        "crash",
+        "add-in",
+        "spreadsheet",
+        "workbook"
+      ],
+      "description": "Disable faulty add-ins and repair the Office installation.",
+      "recommended_action": "Start Excel in safe mode. If the crash continues, raise a Software ticket for Application Support."
+    },
+    {
+      "article_id": "KB005",
+      "title": "Requesting a new laptop or hardware",
+      "keywords": [
+        "laptop",
+        "hardware",
+        "device",
+        "monitor",
+        "request",
+        "new"
+      ],
+      "description": "Standard hardware catalogue and the approval route for new devices.",
+      "recommended_action": "Raise a Hardware ticket or submit a Purchase Request with a business justification."
+    },
+    {
+      "article_id": "KB006",
+      "title": "Purchase request approval limits",
+      "keywords": [
+        "purchase",
+        "buy",
+        "approval",
+        "budget",
+        "cost",
+        "spend"
+      ],
+      "description": "Requests under 500 GBP are auto-approved; higher amounts need manager and finance approval.",
+      "recommended_action": "Include item, quantity, cost and a clear business justification in your request."
+    },
+    {
+      "article_id": "KB007",
+      "title": "Shared mailbox not receiving email",
+      "keywords": [
+        "email",
+        "mailbox",
+        "shared",
+        "outlook",
+        "receive"
+      ],
+      "description": "Check mail flow rules and delegate access for shared mailboxes.",
+      "recommended_action": "Raise an Email ticket with the mailbox name. Critical if business applications are affected."
+    },
+    {
+      "article_id": "KB008",
+      "title": "Onboarding checklist for new starters",
+      "keywords": [
+        "onboarding",
+        "new starter",
+        "joiner",
+        "induction",
+        "hr"
+      ],
+      "description": "Equipment, accounts and training steps for a new employee's first week.",
+      "recommended_action": "HR raises an Access/Account ticket and a Hardware ticket at least five working days before start."
+    },
+    {
+      "article_id": "KB009",
+      "title": "Mobile calendar and email sync",
+      "keywords": [
+        "mobile",
+        "phone",
+        "calendar",
+        "sync",
+        "invitation"
+      ],
+      "description": "Re-add the work account on your phone to restore calendar syncing.",
+      "recommended_action": "Remove and re-add the work account. Raise an Email ticket if invitations still do not sync."
+    },
+    {
+      "article_id": "KB010",
+      "title": "Reporting a security incident",
+      "keywords": [
+        "security",
+        "phishing",
+        "suspicious",
+        "breach",
+        "scam"
+      ],
+      "description": "How to report phishing emails and suspected security incidents quickly.",
+      "recommended_action": "Do not click links. Forward the email to the security mailbox and raise a Critical ticket."
+    }
+  ]
+}

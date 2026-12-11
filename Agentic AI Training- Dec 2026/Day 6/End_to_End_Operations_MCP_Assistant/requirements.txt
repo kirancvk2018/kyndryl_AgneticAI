@@ -1,0 +1,6 @@
+# Packages for the Operations Assistant.
+# Install with:  python -m pip install -r requirements.txt
+# Versions are pinned to the ones this project was tested with.
+mcp==1.30.0
+openai==3.63.0
+python-dotenv==1.2.4

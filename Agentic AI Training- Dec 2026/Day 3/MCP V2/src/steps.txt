@@ -1,0 +1,11 @@
+Activate the enviroment
+Install dependencies
+In terminal, python src/mcp_server.py
+In new terminal, 
+npx @modelcontextprotocol/inspector : Provide server name and http://127.0.0.1:8000/mcp
+Test the tools. Creating tools updates runtime_store.json.
+
+Keep the server running, 
+    python assistant.py ask "Who is employee EMP1001?"
+    python assistant.py chat
+    python assistant.py tools
